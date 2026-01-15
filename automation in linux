@@ -1,0 +1,17 @@
+<h1> AUTOMATION IN LINUX DIRECT IN THEIR SCRIPT 
+
+A) vim myfirstscript.sh 
+
+#!/bin/bash
+yum update -y
+yum install httpd -y
+systemctl start httpd
+systemctl enable httpd
+systemctl status httpd
+echo "<h1> heelo this is my automation page" > /var/www/html/index.html
+
+B) bash myfirstscript.sh  = run to command
+
+C) chmod 744 myfirstscript.sh  = execute permission
+
+D) ./ myfirstscript.sh  = Direct deploy
